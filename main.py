@@ -1,9 +1,12 @@
-"""make.fun entry: The One-Sentence Debugging Rule (under 200 chars)."""
+"""make.fun entry: The One-Sentence Debugging Rule.
+
+A single rule, under 200 characters, for finding and fixing bugs faster.
+"""
 import os
 
 LINE = (
     "Never debug the code you meant to write: print what the code actually "
-    "did, in the order it did it, and let the log confess first."
+    "did, in the order it did it, and let the log confess before you guess."
 )
 
 def main() -> None:
